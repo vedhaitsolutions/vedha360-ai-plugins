@@ -1,0 +1,16 @@
+{
+  "name": "vedha360",
+  "description": "Vedha360 plugins: Hindu scripture, pañcāṅga, festivals, temple towns and yātrā routes from the Vedha360 MCP connector.",
+  "owner": {
+    "name": "Vedha IT Solutions Private Limited",
+    "email": "support@vedha360.com",
+    "url": "https://vedha360.com"
+  },
+  "plugins": [
+    {
+      "name": "vedha360",
+      "source": "./plugins/vedha360",
+      "description": "The Vedha360 MCP connector plus study skills for scripture verses, the daily pañcāṅga and pilgrimage planning."
+    }
+  ]
+}

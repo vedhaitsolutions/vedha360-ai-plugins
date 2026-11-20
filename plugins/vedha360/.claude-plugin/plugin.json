@@ -1,0 +1,20 @@
+{
+  "name": "vedha360",
+  "displayName": "Vedha360",
+  "version": "1.0.0",
+  "description": "Hindu scripture verses with sources and licences, the daily pañcāṅga, festivals, temple towns and yātrā routes, through the read-only Vedha360 MCP connector, plus study and planning skills.",
+  "author": {
+    "name": "Vedha IT Solutions Private Limited",
+    "email": "support@vedha360.com",
+    "url": "https://vedha360.com"
+  },
+  "homepage": "https://vedha360.com/developers/mcp",
+  "repository": "https://github.com/vedhaitsolutions/vedha360-ai-plugins",
+  "license": "MIT",
+  "keywords": ["hindu", "scripture", "bhagavad-gita", "panchang", "festivals", "pilgrimage", "sanskrit", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://vedha360.com/developers/mcp",
+  "supportUrl": "https://vedha360.com/contact#developers",
+  "privacyPolicyUrl": "https://vedha360.com/privacy#ai-connector",
+  "termsOfServiceUrl": "https://vedha360.com/terms"
+}
