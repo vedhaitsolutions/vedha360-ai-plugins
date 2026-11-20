@@ -1,0 +1,11 @@
+{
+  "name": "vedha360",
+  "version": "1.0.0",
+  "description": "Hindu scripture verses with sources and licences, the daily pañcāṅga, festivals, temple towns and yātrā routes from the read-only Vedha360 MCP connector.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "vedha360": {
+      "httpUrl": "https://mcp.vedha360.com/mcp"
+    }
+  }
+}
