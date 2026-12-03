@@ -82,9 +82,11 @@ skills give its reference only and do not reconstruct it.
 - The files in this repository are licensed under the [MIT License](LICENSE).
 - The Vedha360 name and logo are not covered by the MIT License.
 - Content served by the Vedha360 connector is not part of this repository. It is governed by the
-  [Vedha360 Terms](https://vedha360.com/terms) and by the licence in each result's `attribution`:
-  Sanskrit texts from Wikisource are CC BY-SA 4.0 (share-alike), and translations, stories and
-  guides are © Vedha360 (display with attribution; no bulk copying).
+  [Vedha360 Terms](https://vedha360.com/terms) and by the licence in each result's `attribution`.
+  Each Sanskrit text carries the licence its attribution names: for example, public domain for
+  texts taken from public-domain printed editions, and CC BY-SA 4.0 (share-alike) for texts from
+  Wikisource. Translations, stories and guides are
+  © Vedha360 (display with attribution; no bulk copying).
 - Privacy: [vedha360.com/privacy#ai-connector](https://vedha360.com/privacy#ai-connector).
 
 ## Support
